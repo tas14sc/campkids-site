@@ -258,3 +258,12 @@
   `;
   document.head.appendChild(style);
 })();
+;(function () {
+  var nav = document.querySelector('nav.links');
+  if (!nav || nav.querySelector('a[href*="elevating-expectations"]')) return;
+  var link = document.createElement('a');
+  link.href = 'elevating-expectations.html';
+  link.textContent = 'The Book';
+  var home = nav.querySelector('a[href="index.html"]');
+  if (home) { home.after(link); } else { nav.prepend(link); }
+})();
