@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elevating Expectations: The Book Behind The Camp Kids</title>
+  <meta name="description" content="Camp Kids is built on the thinking in Debby Moore's book, Elevating Expectations. It's the foundation the program stands on.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Boogaloo&family=Nunito:wght@400;600;700;800&family=Lora:ital,wght@1,400;1,500;1,600&display=swap">
+
+  <!-- Backup styles, so this page still looks right when opened by itself.
+       On the live site, styles.css overrides everything in this block. -->
+  <style>
+    @layer backup {
+      :root {
+        --green-deep:#1c4a2e; --green-dark:#14352a; --green-darker:#0e2820; --green-mid:#2d6e44; --green-pale:#a5c9a8;
+        --red:#b8291a; --red-warm:#d4392a; --red-deep:#7a1a10; --cream:#ede0c0; --cream-bright:#f7f1e3;
+        --tan:#c8a06a; --tan-light:#d4b27a; --bark:#6b3d18; --bark-dark:#4a2810; --ink:#1a1510;
+        --font-display:'Boogaloo',cursive; --font-body:'Nunito',sans-serif; --font-italic:'Lora',Georgia,serif;
+        --max-w:1200px; --pad:clamp(1.25rem,4vw,2.5rem);
+      }
+      * { box-sizing:border-box; }
+      body { margin:0; background:linear-gradient(#0e2820,#14352a 50%,#0a1f18); color:var(--cream); font:400 17px/1.65 var(--font-body); }
+      a { color:var(--tan-light); text-decoration:none; }
+      .container { max-width:var(--max-w); margin:0 auto; padding:0 var(--pad); }
+      .nav-inner { max-width:var(--max-w); margin:0 auto; padding:.7rem var(--pad); display:flex; flex-wrap:wrap; gap:.6rem 2rem; align-items:center; justify-content:space-between; }
+      .brand { display:flex; align-items:center; gap:.7rem; }
+      .brand img { width:64px; height:64px; }
+      .brand-text { font:1.75rem var(--font-display); color:var(--cream); white-space:nowrap; }
+      .nav-toggle { display:none; }
+      .links { display:flex; flex-wrap:wrap; gap:.3rem 1.3rem; }
+      .links a { font-weight:700; color:var(--cream); }
+      .links a.active { color:var(--tan-light); }
+      .site-footer { text-align:center; padding:3rem var(--pad); }
+      .footer-mark { font:1.9rem var(--font-display); }
+      .footer-tag { font-family:var(--font-italic); font-style:italic; color:var(--tan-light); margin-bottom:1rem; }
+      .footer-copy { font-size:.85rem; margin-top:1rem; }
+    }
+  </style>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="misc/camp-kids-badge.svg">
+
+  <!-- Styles used only on this page. Every class starts with "ee-". -->
+  <style>
+    .ee-top { padding-top: clamp(2rem, 5vw, 4rem); }
+
+    .ee-statement {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: clamp(1.6rem, 4vw, 3rem);
+      background: var(--cream-bright);
+      border: 3px solid var(--bark);
+      border-radius: 6px;
+      text-align: center;
+    }
+    .ee-statement h1 {
+      margin: 0 0 1rem;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(1.9rem, 4.6vw, 3.3rem);
+      line-height: 1.1;
+      color: var(--green-deep);
+      text-shadow: none;
+      text-wrap: balance;
+    }
+    .ee-statement p {
+      margin: 0;
+      font-size: clamp(1.1rem, 2vw, 1.35rem);
+      line-height: 1.5;
+      font-weight: 600;
+      color: var(--ink);
+      text-wrap: balance;
+    }
+
+    /* The two overlapping books */
+    .ee-books {
+      display: grid;
+      grid-template-columns: repeat(20, 1fr);
+      max-width: 680px;
+      margin: clamp(2.5rem, 6vw, 4.5rem) auto;
+    }
+    .ee-book {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 3px;
+      box-shadow: 0 0 0 1px rgba(247, 241, 227, .35), 0 18px 36px rgba(0, 0, 0, .55);
+    }
+    .ee-book-main { grid-column: 1 / 12; grid-row: 1; }
+    .ee-book-work { grid-column: 11 / 21; grid-row: 1; margin-top: 46%; z-index: 1; }
+
+    /* Superpower statement and its points */
+    .ee-power {
+      display: grid;
+      grid-template-columns: 1.1fr 1fr;
+      gap: clamp(2rem, 5vw, 4.5rem);
+      align-items: start;
+      padding-bottom: 5rem;
+    }
+    .ee-power h2 {
+      margin: 0;
+      font-family: var(--font-display);
+      font-weight: 400;
+      font-size: clamp(2rem, 4.4vw, 3.4rem);
+      line-height: 1.12;
+      color: var(--cream);
+      text-wrap: balance;
+    }
+    .ee-points { list-style: none; margin: 0; padding: 0; }
+    .ee-points li {
+      display: grid;
+      grid-template-columns: 38px 1fr;
+      gap: 1rem;
+      padding: 0 0 1.6rem;
+      font-size: 1.15rem;
+      line-height: 1.5;
+    }
+    .ee-points svg { width: 38px; height: 38px; }
+    .ee-points h3 { margin: 0 0 .3rem; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 2.2vw, 1.7rem); line-height: 1.15; color: var(--tan-light); }
+    .ee-points p { margin: 0; font-size: 1.05rem; line-height: 1.55; }
+
+    @media (max-width: 760px) {
+      .ee-power { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <div class="sky"></div>
+  <div class="fireflies"></div>
+  <div class="trees"></div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="index.html">
+        <img src="misc/camp-kids-badge.svg" alt="" onerror="this.remove()">
+        <span class="brand-text">The Camp Kids</span>
+      </a>
+      <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+      <nav class="links">
+        <a href="index.html">Home</a>
+        <a href="elevating-expectations.html" class="active">The Book</a>
+        <a href="characters.html">Characters</a>
+        <a href="concepts.html">Curriculum</a>
+        <a href="camps.html">Camps</a>
+        <a href="store.html">Outpost</a>
+        <a href="socials.html">Socials</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="container ee-top">
+      <div class="ee-statement">
+        <h1>Camp Kids is built on the thinking in Debby Moore’s book, “Elevating Expectations.”</h1>
+        <p>The book isn’t just a companion piece. It’s the foundation the program stands on.</p>
+      </div>
+
+      <div class="ee-books">
+        <img class="ee-book ee-book-main" src="misc/book-elevating-expectations.jpg" width="737" height="965" alt="Cover of Elevating Expectations by Debby Moore: a painted acorn with the Camp Kids patch on it">
+        <img class="ee-book ee-book-work" src="misc/book-cookies-eq-workbook.jpg" width="792" height="1024" alt="Cover of Cookie's EQ Workbook: Camp Cookie stirring a bowl above the EQ Treasure Map">
+      </div>
+    </section>
+
+    <section class="container ee-power">
+      <h2>Camp Kids makes abstract, unseeable skills visible. This is Debby’s superpower as an artist-educator…</h2>
+
+      <ul class="ee-points">
+        <li><svg viewBox="0 0 38 38" aria-hidden="true"><use href="#ee-log"/></svg><div><h3>The characters are metaphors, not mascots.</h3><p>Every element of every character is the lesson. Clipboard Cole’s compass means direction, his canteen means thirst for knowledge, and his magnifying glass means looking deeper.</p></div></li>
+        <li><svg viewBox="0 0 38 38" aria-hidden="true"><use href="#ee-log"/></svg><div><h3>It bridges EQ and academics at the same time.</h3><p>Ranger Ross teaches verbs and adverbs through self-control and intentional behavior. Jig Jen teaches adjectives through caring about quality and self-expression.</p></div></li>
+        <li><svg viewBox="0 0 38 38" aria-hidden="true"><use href="#ee-log"/></svg><div><h3>It demolishes the “age-appropriate” ceiling without apology.</h3><p>Camp Kids is built on what children can do when the support and inspiration are right.</p></div></li>
+        <li><svg viewBox="0 0 38 38" aria-hidden="true"><use href="#ee-log"/></svg><div><h3>The camp theme is a total environment, not a cosmetic wrapper.</h3><p>Lighting, music, scent and the campsite itself shape how a classroom feels and works, all day, every day.</p></div></li>
+      </ul>
+      <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="ee-log" viewBox="0 0 38 38">
+        <circle cx="19" cy="19" r="17" fill="#c8a06a" stroke="#6b3d18" stroke-width="4"/>
+        <g fill="none" stroke="#6b3d18" stroke-width="1.5"><circle cx="19" cy="19" r="11"/><circle cx="19" cy="19" r="6.5"/><circle cx="19" cy="19" r="2"/></g>
+      </symbol></svg>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-mark">The Camp Kids</div>
+    <div class="footer-tag">Elevating Expectations — EQ drives IQ</div>
+    <div class="footer-contact">
+      <a href="https://instagram.com/thecampkids" target="_blank" rel="noopener">@thecampkids</a>
+      <span class="dot">·</span>
+      <a href="mailto:info@thecampkids.com">info@thecampkids.com</a>
+    </div>
+    <div class="footer-copy">© <span id="year"></span> The Camp Kids · Created by Debby Moore · thecampkids.com</div>
+  </footer>
+
+  <script src="scripts.js"></script>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
